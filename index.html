@@ -1,0 +1,636 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mohd Shahbaz Shaikh | Data Analyst</title>
+
+    <meta name="description"
+          content="Mohd Shahbaz Shaikh — Data Analyst skilled in SQL, Power BI, Excel, Python and data visualization.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0a0a0a;
+            color: #f5f5f5;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(10,10,10,0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #222;
+        }
+
+        .nav-content {
+            height: 70px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #888;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #aaa;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: white;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .tag {
+            color: #999;
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 8vw, 85px);
+            line-height: 1;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: #777;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 19px;
+            max-width: 700px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 13px 22px;
+            border: 1px solid #555;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: white;
+            color: black;
+            border-color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.85;
+        }
+
+        /* SECTIONS */
+
+        section {
+            padding: 100px 0;
+            border-top: 1px solid #1d1d1d;
+        }
+
+        .section-title {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            color: #888;
+            margin-bottom: 45px;
+        }
+
+        /* ABOUT */
+
+        .about-text {
+            max-width: 800px;
+            color: #aaa;
+            font-size: 18px;
+        }
+
+        /* SKILLS */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            padding: 12px 18px;
+            border: 1px solid #333;
+            border-radius: 5px;
+            color: #ccc;
+        }
+
+        /* PROJECTS */
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .project {
+            border: 1px solid #292929;
+            padding: 30px;
+            border-radius: 8px;
+            transition: 0.3s;
+            background: #0d0d0d;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            border-color: #555;
+        }
+
+        .project-number {
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .project h3 {
+            font-size: 23px;
+            margin-bottom: 10px;
+        }
+
+        .project p {
+            color: #888;
+            margin-bottom: 20px;
+        }
+
+        .tools {
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        /* CERTIFICATIONS */
+
+        .certifications {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .certificate {
+            padding: 25px;
+            border: 1px solid #292929;
+            border-radius: 7px;
+        }
+
+        .certificate h3 {
+            margin-bottom: 5px;
+        }
+
+        .certificate p {
+            color: #888;
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            max-width: 700px;
+        }
+
+        .contact-box p {
+            color: #999;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .contact-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid #222;
+            padding: 30px 0;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 700px) {
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                min-height: 80vh;
+            }
+
+            .projects,
+            .certifications {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 70px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <div class="container nav-content">
+
+            <div class="logo">
+                Mohd Shahbaz <span>Shaikh</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+
+    <header class="hero">
+        <div class="container">
+
+            <div class="hero-content">
+
+                <div class="tag">
+                    DATA ANALYST • POWER BI • SQL • PYTHON
+                </div>
+
+                <h1>
+                    Mohd Shahbaz<br>
+                    <span>Shaikh.</span>
+                </h1>
+
+                <p>
+                    Aspiring Data Analyst focused on transforming raw data
+                    into meaningful insights using SQL, Power BI, Excel,
+                    Python and modern data technologies.
+                </p>
+
+                <div class="buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        View My Projects
+                    </a>
+
+                    <a href="#contact" class="btn">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <div class="container">
+
+            <h2 class="section-title">About Me</h2>
+
+            <p class="section-subtitle">
+                Turning data into insights and business decisions.
+            </p>
+
+            <p class="about-text">
+                I am an aspiring Data Analyst and future Data Scientist
+                with a strong interest in solving real-world business
+                problems using data.
+
+                <br><br>
+
+                My work focuses on data cleaning, analysis,
+                visualization, dashboard development and automation.
+                I enjoy working with SQL, Power BI, Excel and Python
+                to transform raw data into actionable insights.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <div class="container">
+
+            <h2 class="section-title">Skills</h2>
+
+            <p class="section-subtitle">
+                Technologies and tools I work with.
+            </p>
+
+            <div class="skills">
+
+                <div class="skill">SQL</div>
+                <div class="skill">Power BI</div>
+                <div class="skill">DAX</div>
+                <div class="skill">Power Query</div>
+                <div class="skill">Microsoft Fabric</div>
+                <div class="skill">Advanced Excel</div>
+                <div class="skill">Python</div>
+                <div class="skill">Pandas</div>
+                <div class="skill">Data Cleaning</div>
+                <div class="skill">Data Visualization</div>
+                <div class="skill">ETL</div>
+                <div class="skill">RAG / AI</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <div class="container">
+
+            <h2 class="section-title">Featured Projects</h2>
+
+            <p class="section-subtitle">
+                Practical projects demonstrating my analytical skills.
+            </p>
+
+            <div class="projects">
+
+                <div class="project">
+
+                    <div class="project-number">01</div>
+
+                    <h3>Sales Analytics Dashboard</h3>
+
+                    <p>
+                        Interactive sales dashboard designed to analyze
+                        revenue, profit, products and business performance.
+                    </p>
+
+                    <div class="tools">
+                        Power BI • DAX • Power Query • Excel
+                    </div>
+
+                </div>
+
+
+                <div class="project">
+
+                    <div class="project-number">02</div>
+
+                    <h3>Excel Claim Management Automation</h3>
+
+                    <p>
+                        Excel-based automation solution designed to
+                        streamline claim data processing and reporting.
+                    </p>
+
+                    <div class="tools">
+                        Excel • Power Query • Automation
+                    </div>
+
+                </div>
+
+
+                <div class="project">
+
+                    <div class="project-number">03</div>
+
+                    <h3>SQL Customer Analysis</h3>
+
+                    <p>
+                        SQL analysis project using aggregations,
+                        joins and window functions to generate
+                        customer and sales insights.
+                    </p>
+
+                    <div class="tools">
+                        SQL • MySQL • Data Analysis
+                    </div>
+
+                </div>
+
+
+                <div class="project">
+
+                    <div class="project-number">04</div>
+
+                    <h3>AI Document Explorer</h3>
+
+                    <p>
+                        AI-powered document exploration system using
+                        embeddings, semantic search and RAG concepts.
+                    </p>
+
+                    <div class="tools">
+                        Python • RAG • Embeddings • AI
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CERTIFICATIONS -->
+
+    <section id="certifications">
+
+        <div class="container">
+
+            <h2 class="section-title">Certifications</h2>
+
+            <p class="section-subtitle">
+                Courses and certifications supporting my data journey.
+            </p>
+
+            <div class="certifications">
+
+                <div class="certificate">
+
+                    <h3>Google Data Analytics</h3>
+
+                    <p>
+                        Data Analytics • SQL • Excel • Data Visualization
+                    </p>
+
+                </div>
+
+
+                <div class="certificate">
+
+                    <h3>Advanced Data Analytics</h3>
+
+                    <p>
+                        Advanced analytics and data science concepts.
+                    </p>
+
+                </div>
+
+
+                <div class="certificate">
+
+                    <h3>Data Science Certification</h3>
+
+                    <p>
+                        Practical data science and analytics training.
+                    </p>
+
+                </div>
+
+
+                <div class="certificate">
+
+                    <h3>Microsoft Fabric Learning</h3>
+
+                    <p>
+                        Data engineering and analytics with Microsoft Fabric.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <div class="container">
+
+            <div class="contact-box">
+
+                <h2 class="section-title">Let's Connect</h2>
+
+                <p>
+                    Interested in data analytics, business intelligence,
+                    or data-driven projects? Feel free to connect with me.
+                </p>
+
+                <div class="contact-links">
+
+                    <a href="https://www.linkedin.com/" class="btn">
+                        LinkedIn
+                    </a>
+
+                    <a href="https://github.com/" class="btn">
+                        GitHub
+                    </a>
+
+                    <a href="mailto:your-email@example.com" class="btn">
+                        Email Me
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            © 2026 Mohd Shahbaz Shaikh. All rights reserved.
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
+```
